@@ -23,7 +23,6 @@ class MyItem extends Item
 ```php
 SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", "symply:myitem"));
 ```
-
 ***
 
 # Tool Item
@@ -31,6 +30,6 @@ SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", 
 ## Pickaxe
 ## Shovel
 ## Hoe
-
 ***
+
 # Armor
