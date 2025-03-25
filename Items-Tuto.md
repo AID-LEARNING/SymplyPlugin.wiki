@@ -1,4 +1,5 @@
-# How to create Item:
+# Simple Item
+## How to create Item:
 
 ```php
 class MyItem extends Item
@@ -17,7 +18,7 @@ class MyItem extends Item
 }
 ```
 
-# How to register Item
+## How to register Item
 
 ```php
 SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", "symply:myitem"));
