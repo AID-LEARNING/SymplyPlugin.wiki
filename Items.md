@@ -31,3 +31,6 @@ SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", 
 ## Pickaxe
 ## Shovel
 ## Hoe
+
+***
+# Armor
