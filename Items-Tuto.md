@@ -23,3 +23,9 @@ class MyItem extends Item
 ```php
 SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", "symply:myitem"));
 ```
+
+# Tool Item
+## Sword
+## Pickaxe
+## Shovel
+## Hoe
