@@ -46,4 +46,5 @@ class Helmet extends Armor
             ->setCreativeInfo(new ItemCreativeInfo(CategoryCreativeEnum::EQUIPMENT, self::ARMOR_SLOT_TO_CREATIVE_GROUP[$this->getArmorSlot()]))
             ->setIcon("exemple_helmet")
     }
-}```
+}
+```
