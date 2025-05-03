@@ -43,7 +43,7 @@ class Helmet extends Armor
 
     public function getItemBuilder(): ItemBuilder {
         return parent::getItemBuilder()
-            ->setCreativeInfo(new ItemCreativeInfo(CategoryCreativeEnum::EQUIPMENT, self::ARMOR_SLOT_TO_CREATIVE_GROUP[$this->getArmorSlot()]))
+            ->setCreativeInfo(new ItemCreativeInfo(CategoryCreativeEnum::EQUIPMENT, GroupCreativeEnum::HELMET))
             ->setIcon("exemple_helmet")
     }
 }
