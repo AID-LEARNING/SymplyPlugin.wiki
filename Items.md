@@ -33,3 +33,17 @@ SymplyItemFactory::getInstance()->register(static fn() => new MyItem("My Item", 
 ***
 
 # Armor
+
+```php
+class Helmet extends Armor
+{
+    public function __construct(ItemIdentifier $identifier, string $name, ArmorTypeInfo $info) {
+        parent::__construct($identifier, $name, $info, [ItemEnchantmentTags::ARMOR]);
+    }
+
+    public function getItemBuilder(): ItemBuilder {
+        return parent::getItemBuilder()
+            ->setCreativeInfo(new ItemCreativeInfo(CategoryCreativeEnum::EQUIPMENT, self::ARMOR_SLOT_TO_CREATIVE_GROUP[$this->getArmorSlot()]))
+            ->setIcon("exemple_helmet")
+    }
+}```
